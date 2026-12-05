@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-04T17:51:36Z",
+  "updated": "2026-12-05T00:49:21Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -2084,9 +2084,9 @@
       "away": "C.D. Buenavista",
       "homeLogo": "/assets/img/teams/cd-san-diego.webp",
       "awayLogo": "/assets/img/teams/cd-buenavista.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "finished",
       "events": []
     },
     {
@@ -2102,9 +2102,9 @@
       "away": "S.D. Ravelo B",
       "homeLogo": "/assets/img/teams/cd-san-jeronimo.webp",
       "awayLogo": "/assets/img/teams/sd-ravelo-b.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 5,
+      "awayScore": 0,
+      "status": "finished",
       "events": []
     },
     {
@@ -4788,14 +4788,14 @@
       "team": "C.D. San Diego",
       "shortName": "San Diego",
       "logo": "/assets/img/teams/cd-san-diego.webp",
-      "played": 12,
+      "played": 13,
       "won": 4,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 7,
       "goalsFor": 20,
       "goalsAgainst": 21,
       "goalDifference": -1,
-      "points": 13
+      "points": 14
     },
     {
       "id": "cd-san-jeronimo",
@@ -4803,14 +4803,14 @@
       "team": "C.D. San Jerónimo",
       "shortName": "San Jerónimo",
       "logo": "/assets/img/teams/cd-san-jeronimo.webp",
-      "played": 12,
-      "won": 3,
+      "played": 13,
+      "won": 4,
       "drawn": 2,
       "lost": 7,
-      "goalsFor": 21,
+      "goalsFor": 26,
       "goalsAgainst": 32,
-      "goalDifference": -11,
-      "points": 11
+      "goalDifference": -6,
+      "points": 14
     },
     {
       "id": "cd-buenavista",
@@ -4818,14 +4818,14 @@
       "team": "C.D. Buenavista",
       "shortName": "Buenavista",
       "logo": "/assets/img/teams/cd-buenavista.webp",
-      "played": 12,
+      "played": 13,
       "won": 2,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 8,
       "goalsFor": 20,
       "goalsAgainst": 44,
       "goalDifference": -24,
-      "points": 8
+      "points": 9
     },
     {
       "id": "afb-tegueste",
@@ -4863,13 +4863,13 @@
       "team": "S.D. Ravelo B",
       "shortName": "Ravelo B",
       "logo": "/assets/img/teams/sd-ravelo-b.webp",
-      "played": 12,
+      "played": 13,
       "won": 1,
       "drawn": 1,
-      "lost": 10,
+      "lost": 11,
       "goalsFor": 10,
-      "goalsAgainst": 49,
-      "goalDifference": -39,
+      "goalsAgainst": 54,
+      "goalDifference": -44,
       "points": 4
     },
     {
